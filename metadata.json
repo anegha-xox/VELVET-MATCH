@@ -1,0 +1,8 @@
+
+{
+  "name": "Velvet Match",
+  "description": "A premium matchmaking app where compatibility meets chemistry, featuring a sophisticated black and pink aesthetic with AI-powered icebreakers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
